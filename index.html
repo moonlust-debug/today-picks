@@ -19,77 +19,97 @@ border-radius:12px;color:inherit;text-decoration:none}
 .p{color:#FF8A5B;font-weight:700}
 .go{flex:none;background:#FF5A1F;color:#fff;font-weight:700;font-size:13px;padding:8px 12px;border-radius:8px}
 .empty{color:#9AA0A6}
+.no{font-style:normal;color:#0F1115;background:#FFD23F;font-weight:800;border-radius:5px;padding:0 6px;margin-right:2px}
+#q{width:100%;padding:11px 12px;margin:0 0 14px;border-radius:10px;border:1px solid #2A2F3A;background:#171A21;color:#E8EAED;font-size:16px}
+#q:focus{outline:none;border-color:#FF5A1F}
+.card[hidden]{display:none}
 .disc{color:#9AA0A6;font-size:12px;margin-top:18px}
 </style></head><body><main>
 <h1>오늘의 상품</h1>
 <p class="sub">영상에서 본 상품을 눌러 쇼핑몰에서 확인하세요</p>
-<a class="card new" href="https://link.coupang.com/a/jASwegH0OO" target="_blank" rel="noopener sponsored">
+<input id="q" type="search" inputmode="numeric" placeholder="영상 속 번호(예: 032)나 상품 이름 검색" aria-label="상품 검색">
+<div id="list">
+<a class="card new" data-k="001 퓨어코치 사방향 슈케어 신발 건조기" href="https://link.coupang.com/a/jCxsFIdpJI" target="_blank" rel="noopener sponsored">
+  <img src="img/261220_0708.jpg" alt="" loading="lazy" referrerpolicy="no-referrer">
+  <div class="tx"><span class="d"><i class="no">001번</i> 12/20 · 오늘</span><b>퓨어코치 사방향 슈케어 신발 건조기</b>
+  <span class="p">51,300원</span></div><span class="go">보기</span></a>
+<a class="card" data-k=" 필립스 고용량 멀티탭 8구 파워타워탭 납작멀티탭 USB C타입 A타입 3포트" href="https://link.coupang.com/a/jASwegH0OO" target="_blank" rel="noopener sponsored">
   <img src="img/261219_0707.png" alt="" loading="lazy" referrerpolicy="no-referrer">
-  <div class="tx"><span class="d">12/19 · 오늘</span><b>필립스 고용량 멀티탭 8구 파워타워탭 납작멀티탭 USB C타입 A타입 3포트</b>
+  <div class="tx"><span class="d">12/19</span><b>필립스 고용량 멀티탭 8구 파워타워탭 납작멀티탭 USB C타입 A타입 3포트</b>
   <span class="p">35,970원</span></div><span class="go">보기</span></a>
-<a class="card" href="https://link.coupang.com/a/jAkbrkLjvU" target="_blank" rel="noopener sponsored">
+<a class="card" data-k=" 뉴스타 가정용 핸디 스팀 청소기 고온 고압스팀청소기 살균 스팀기 주방용 20초속열 대용량 물탱크550ML" href="https://link.coupang.com/a/jAkbrkLjvU" target="_blank" rel="noopener sponsored">
   <img src="img/261218_2307.png" alt="" loading="lazy" referrerpolicy="no-referrer">
   <div class="tx"><span class="d">12/18</span><b>뉴스타 가정용 핸디 스팀 청소기 고온 고압스팀청소기 살균 스팀기 주방용 20초속열 대용량 물탱크550ML</b>
   <span class="p">59,900원</span></div><span class="go">보기</span></a>
-<a class="card" href="https://link.coupang.com/a/jxyHjQPgwC" target="_blank" rel="noopener sponsored">
+<a class="card" data-k=" BLACK K7 강아지 자동 발세척기 소형/중형 반려동물용 깊은 세정, 핑크화이트, 1개" href="https://link.coupang.com/a/jxyHjQPgwC" target="_blank" rel="noopener sponsored">
   <img src="img/261217_0706.jpg" alt="" loading="lazy" referrerpolicy="no-referrer">
   <div class="tx"><span class="d">12/17</span><b>BLACK K7 강아지 자동 발세척기 소형/중형 반려동물용 깊은 세정, 핑크화이트, 1개</b>
   <span class="p">26,400원</span></div><span class="go">보기</span></a>
-<a class="card" href="https://naver.me/G3vEi5Fz" target="_blank" rel="noopener sponsored">
+<a class="card" data-k=" 풀라스 접이식 핸디형 스팀다리미 5초예열 여행용 휴대용" href="https://naver.me/G3vEi5Fz" target="_blank" rel="noopener sponsored">
   <img src="https://shop-phinf.pstatic.net/20260519_270/1779171262041tlswo_PNG/56152108100858845_734155235.png" alt="" loading="lazy" referrerpolicy="no-referrer">
   <div class="tx"><span class="d">12/16</span><b>풀라스 접이식 핸디형 스팀다리미 5초예열 여행용 휴대용</b>
   <span class="p">45,890원</span></div><span class="go">보기</span></a>
-<a class="card" href="https://naver.me/5hoir9ZW" target="_blank" rel="noopener sponsored">
+<a class="card" data-k=" 조셉드림 나혼자산다 주현영 초강력 자석 창문닦이 베란다 유리창 청소 5-30mm" href="https://naver.me/5hoir9ZW" target="_blank" rel="noopener sponsored">
   <img src="https://shop-phinf.pstatic.net/20241010_296/17285396009690D6Jr_JPEG/21742188184388521_1862449944.jpg" alt="" loading="lazy" referrerpolicy="no-referrer">
   <div class="tx"><span class="d">12/14</span><b>조셉드림 나혼자산다 주현영 초강력 자석 창문닦이 베란다 유리창 청소 5-30mm</b>
   <span class="p">46,900원</span></div><span class="go">보기</span></a>
-<a class="card" href="https://naver.me/GtYCPbK0" target="_blank" rel="noopener sponsored">
+<a class="card" data-k=" 휴멜 대용량 유리용기 무선 스탠드쵸퍼 멀티 다지기 야채 마늘 고기 이유식 분쇄기" href="https://naver.me/GtYCPbK0" target="_blank" rel="noopener sponsored">
   <img src="https://shop-phinf.pstatic.net/20260826_105/178770591650015HfM_JPEG/29445513539577351_105088115.jpg" alt="" loading="lazy" referrerpolicy="no-referrer">
   <div class="tx"><span class="d">12/13</span><b>휴멜 대용량 유리용기 무선 스탠드쵸퍼 멀티 다지기 야채 마늘 고기 이유식 분쇄기</b>
   <span class="p">59,900원</span></div><span class="go">보기</span></a>
-<a class="card" href="https://naver.me/5Jqb4qDW" target="_blank" rel="noopener sponsored">
+<a class="card" data-k=" 풀라스 프리미엄 보풀제거기 세탁소 업소용" href="https://naver.me/5Jqb4qDW" target="_blank" rel="noopener sponsored">
   <img src="https://shop-phinf.pstatic.net/20261029_70/1793244328929piC8T_JPEG/127419553857751547_1142496116.jpg" alt="" loading="lazy" referrerpolicy="no-referrer">
   <div class="tx"><span class="d">12/12</span><b>풀라스 프리미엄 보풀제거기 세탁소 업소용</b>
   <span class="p">40,890원</span></div><span class="go">보기</span></a>
-<a class="card" href="https://naver.me/FvT9xz55" target="_blank" rel="noopener sponsored">
+<a class="card" data-k=" 미니 제습기 원룸 드레스룸 소형 화장실 자취방 저소음 무소음 아기방 제습기 2L" href="https://naver.me/FvT9xz55" target="_blank" rel="noopener sponsored">
   <img src="https://shop-phinf.pstatic.net/20250516_199/1747375136079OWIsW_JPEG/91935024809347868_444224770.jpg" alt="" loading="lazy" referrerpolicy="no-referrer">
   <div class="tx"><span class="d">12/11</span><b>미니 제습기 원룸 드레스룸 소형 화장실 자취방 저소음 무소음 아기방 제습기 2L</b>
   <span class="p">49,900원</span></div><span class="go">보기</span></a>
-<a class="card" href="https://naver.me/xTyoAtPN" target="_blank" rel="noopener sponsored">
+<a class="card" data-k=" 아이린 침대 틈새수납장 얇은 틈새장 선반 미니 협탁 원목 일반형 화이트 A-기본형 맞춤제작" href="https://naver.me/xTyoAtPN" target="_blank" rel="noopener sponsored">
   <img src="https://shop-phinf.pstatic.net/20250813_22/1755060169524Netdr_PNG/89192935938828424_892793101.png" alt="" loading="lazy" referrerpolicy="no-referrer">
   <div class="tx"><span class="d">12/10</span><b>아이린 침대 틈새수납장 얇은 틈새장 선반 미니 협탁 원목 일반형 화이트 A-기본형 맞춤제작</b>
   <span class="p">44,900원</span></div><span class="go">보기</span></a>
-<a class="card" href="https://naver.me/5c8lPbjq" target="_blank" rel="noopener sponsored">
+<a class="card" data-k=" 리바인 만능 무선 전동청소솔 9in1 화장실 욕실 주방 다용도 방수 청소브러시" href="https://naver.me/5c8lPbjq" target="_blank" rel="noopener sponsored">
   <img src="https://shop-phinf.pstatic.net/20250725_95/1753434082963MJags_JPEG/50462419093211614_1532238894.jpg" alt="" loading="lazy" referrerpolicy="no-referrer">
   <div class="tx"><span class="d">12/09</span><b>리바인 만능 무선 전동청소솔 9in1 화장실 욕실 주방 다용도 방수 청소브러시</b>
   <span class="p">38,800원</span></div><span class="go">보기</span></a>
-<a class="card" href="https://naver.me/xnO7uMBq" target="_blank" rel="noopener sponsored">
+<a class="card" data-k=" 슬립앤슬립 리얼오가닉 안고자는 임산부 체압분산 S자형 바디베개 바디필로우" href="https://naver.me/xnO7uMBq" target="_blank" rel="noopener sponsored">
   <img src="https://shop-phinf.pstatic.net/20250401_197/1743475373887wsTxp_JPEG/77608230994976198_756338852.jpg" alt="" loading="lazy" referrerpolicy="no-referrer">
   <div class="tx"><span class="d">12/08</span><b>슬립앤슬립 리얼오가닉 안고자는 임산부 체압분산 S자형 바디베개 바디필로우</b>
   <span class="p">69,000원</span></div><span class="go">보기</span></a>
-<a class="card" href="https://naver.me/GvWEvmVO" target="_blank" rel="noopener sponsored">
+<a class="card" data-k=" 오브제팜 모던스퀘어 식기건조대 주방 싱크대 그릇 설거지 물빠짐 건조대" href="https://naver.me/GvWEvmVO" target="_blank" rel="noopener sponsored">
   <img src="https://shop-phinf.pstatic.net/20230803_162/1691058671571ROYLH_JPEG/1217966311810164_491378488.jpg" alt="" loading="lazy" referrerpolicy="no-referrer">
   <div class="tx"><span class="d">12/06</span><b>오브제팜 모던스퀘어 식기건조대 주방 싱크대 그릇 설거지 물빠짐 건조대</b>
   <span class="p">56,000원</span></div><span class="go">보기</span></a>
-<a class="card" href="https://naver.me/xZKgv9yx" target="_blank" rel="noopener sponsored">
+<a class="card" data-k=" 대형 압축박스 이불 정리함 파우치 겨울옷 롱패딩 의류 압축팩 진공팩 이불팩 의류 아우터" href="https://naver.me/xZKgv9yx" target="_blank" rel="noopener sponsored">
   <img src="https://shop-phinf.pstatic.net/20260518_211/177908348870890VTz_JPEG/31291282578952798_1743013651.jpg" alt="" loading="lazy" referrerpolicy="no-referrer">
   <div class="tx"><span class="d">12/05</span><b>대형 압축박스 이불 정리함 파우치 겨울옷 롱패딩 의류 압축팩 진공팩 이불팩 의류 아우터</b>
   <span class="p">59,000원</span></div><span class="go">보기</span></a>
-<a class="card" href="https://link.coupang.com/a/jcd3pGjlF6" target="_blank" rel="noopener sponsored">
+<a class="card" data-k=" [모서리부터 바닥까지 깔끔]집안굿 욕실 바닥 청소솔 화장실 청소도구, 퓨어화이트, 1개" href="https://link.coupang.com/a/jcd3pGjlF6" target="_blank" rel="noopener sponsored">
   <img src="img/261204_1040.png" alt="" loading="lazy" referrerpolicy="no-referrer">
   <div class="tx"><span class="d">12/04</span><b>[모서리부터 바닥까지 깔끔]집안굿 욕실 바닥 청소솔 화장실 청소도구, 퓨어화이트, 1개</b>
   <span class="p">13,900원</span></div><span class="go">보기</span></a>
-<a class="card" href="https://link.coupang.com/a/jbydfRSnIG" target="_blank" rel="noopener sponsored">
+<a class="card" data-k=" 코멧 테니스공 가구발 커버 16P" href="https://link.coupang.com/a/jbydfRSnIG" target="_blank" rel="noopener sponsored">
   <img src="img/261204_0053.jpg" alt="" loading="lazy" referrerpolicy="no-referrer">
   <div class="tx"><span class="d">12/04</span><b>코멧 테니스공 가구발 커버 16P</b>
   <span class="p">10,670원</span></div><span class="go">보기</span></a>
-<a class="card" href="https://link.coupang.com/a/jaPApDamGG" target="_blank" rel="noopener sponsored">
+<a class="card" data-k=" 메오 먼지몬스터 클린 슬라임 먼지제거젤 200g, 블루, 4개" href="https://link.coupang.com/a/jaPApDamGG" target="_blank" rel="noopener sponsored">
   <img src="img/261203_1430.jpg" alt="" loading="lazy" referrerpolicy="no-referrer">
   <div class="tx"><span class="d">12/03</span><b>메오 먼지몬스터 클린 슬라임 먼지제거젤 200g, 블루, 4개</b>
   <span class="p">5,800원</span></div><span class="go">보기</span></a>
-<a class="card" href="https://link.coupang.com/a/jaEIgqvl0K" target="_blank" rel="noopener sponsored">
+<a class="card" data-k=" 픽스몰 마우스 손목 받침대" href="https://link.coupang.com/a/jaEIgqvl0K" target="_blank" rel="noopener sponsored">
   <img src="img/261203_1117.png" alt="" loading="lazy" referrerpolicy="no-referrer">
   <div class="tx"><span class="d">12/03</span><b>픽스몰 마우스 손목 받침대</b>
   <span class="p">5,000원</span></div><span class="go">보기</span></a>
+</div>
+<p class="empty" id="none" hidden>찾는 번호가 없습니다. 번호를 다시 확인해 주세요.</p>
 <p class="disc">이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다. 네이버 쇼핑 커넥트 제휴 링크도 포함되어 있어 구매 시 수수료를 받을 수 있습니다.</p>
-</main></body></html>
+</main>
+<script>
+const q=document.getElementById("q"),cs=[...document.querySelectorAll("#list .card")],none=document.getElementById("none");
+function f(){let v=q.value.trim().toLowerCase().replace(/번$/,"");const n=/^\d+$/.test(v)?v.padStart(3,"0"):"";let k=0;
+for(const c of cs){const t=c.dataset.k.toLowerCase();const ok=!v||(n?t.startsWith(n+" "):t.includes(v));c.hidden=!ok;if(ok)k++}
+none.hidden=!v||k>0}
+q.addEventListener("input",f);
+const h=new URLSearchParams(location.search).get("n")||location.hash.slice(1);if(h){q.value=h;f()}
+</script></body></html>
